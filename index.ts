@@ -9,7 +9,7 @@ async function main() {
 
     console.log("Navigating to IMDB-Test...");
 
-    await page.goto("https://www.imdb.com/es/title/tt2076298/");
+    await page.goto("https://www.themoviedb.org/");
 
     const captchaLocator = page.getByText('Confirme que es humano');
 
