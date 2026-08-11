@@ -33,5 +33,6 @@ export const Config = {
     // Si el link cambia, lo cambias aquí.
     urls: {
         tmdb: 'https://www.themoviedb.org/',
+        imdb: 'https://www.imdb.com/es/',
     }
 };

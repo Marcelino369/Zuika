@@ -1,13 +1,20 @@
 import { createBrowserSession } from './src/core/browser.factory';
 import { Config } from './src/config/env.config';
+import { scraperTMDB } from "./src/scraper/tmdb.scraper";
 
 async function main() {
     const { browser, page } = await createBrowserSession();
 
-    await page.goto(Config.urls.tmdb);
-    console.log("¡Entramos a la página!");
+    try {
+        const movies = await scraperTMDB(page, 'Demon Slayer');
 
-    await browser.close();
+        console.table(movies);
+    } catch (error) {
+        console.error("Ocurrió un error:", error);
+    } finally {
+        await browser.close();
+        console.log("Navegador cerrado.");
+    }
 }
 
 main();
