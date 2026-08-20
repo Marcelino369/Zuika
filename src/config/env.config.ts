@@ -34,5 +34,6 @@ export const Config = {
     urls: {
         tmdb: 'https://www.themoviedb.org/',
         imdb: 'https://www.imdb.com/es/',
+        whatsapp: 'https://web.whatsapp.com/',
     }
 };
