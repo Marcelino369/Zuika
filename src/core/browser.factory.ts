@@ -1,5 +1,6 @@
-import { chromium, firefox, webkit, Browser, BrowserContext, Page } from 'playwright';
-import { Config } from '../config/env.config';
+import type { Browser, BrowserContext, Page } from 'playwright';
+import { chromium, firefox, webkit,  } from 'playwright';
+import { Config } from '../config/env.config.js';
 
 export async function createBrowserSession(): Promise<{ browser: Browser; context: BrowserContext; page: Page }> {
 
@@ -25,7 +26,6 @@ export async function createBrowserSession(): Promise<{ browser: Browser; contex
     // =========================================================================================================
     const context = await browser.newContext({
         viewport: Config.browser.viewport,   // Tamaño de la ventana
-        userAgent: Config.browser.useragent, // DNI digital
     });
 
     // =========================================================================================================

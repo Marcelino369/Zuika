@@ -1,6 +1,7 @@
-import { chromium, BrowserContext, Page } from 'playwright';
+import type { Page, BrowserContext } from 'playwright';
+import { chromium } from 'playwright';
+import { Config } from '../config/env.config.js';
 import path from 'path';
-import { Config } from '../config/env.config';
 
 export async function createPersistentSession(): Promise<{ context: BrowserContext; page: Page }> {
 
@@ -9,7 +10,6 @@ export async function createPersistentSession(): Promise<{ context: BrowserConte
     const context = await chromium.launchPersistentContext(userDataDir, {
         headless: Config.browser.headless,
         viewport: Config.browser.viewport,
-        userAgent: Config.browser.useragent,
         args: ['--no-sandbox', '--disable-setuid-sandbox']
     });
 

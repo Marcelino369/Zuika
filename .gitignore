@@ -1,47 +1,45 @@
-# dependencies (bun install)
-node_modules
+# ==========================================
+# Dependencias, compilación y cachés
+# ==========================================
+node_modules/
+dist/
 
-# output
-out
-dist
-*.tgz
-
-# code coverage
-coverage
-*.lcov
-
-# logs
-logs
-_.log
-report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
-
-# dotenv environment variable files
+# ==========================================
+# Secretos, credenciales y datos personales
+# ==========================================
 .env
-.env.development.local
-.env.test.local
-.env.production.local
-.env.local
+.env.*
 
-# caches
-.eslintcache
-.cache
-*.tsbuildinfo
+# ==========================================
+# Carpetas compartidas
+# ==========================================
+user_data/*
+media/*
+data/*
 
-# IntelliJ based IDEs
-.idea
+# ==========================================
+# Cookies y sesiones sueltas
+# ==========================================
+cookies.json
+auth.json
+storageState.json
+*.session
 
-# Finder (MacOS) folder config
-.DS_Store
-
-# Sesiones persistentes de navegador y datos personales
-user_data/
-user_data
-
-# Archivos de medios
-src/utils/*.mp3
-src/utils/*.mp4
+# ==========================================
+# Archivos multimedia y documentos
+# ==========================================
 *.mp3
 *.mp4
+*.wav
+*.ogg
+*.mkv
+*.pdf
+*.csv
+*.zip
+*.png
+*.jpg
 
-# Configuraciones de editor
-.idea/
+# ==========================================
+# Logs
+# ==========================================
+*.log
